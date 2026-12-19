@@ -1,0 +1,4 @@
+# Only nodes/dedupe.py needs this. The runner and the other samples use the standard
+# library alone. pandas is preinstalled in the real code node sandbox; install it here
+# so the sample runs the same way locally.
+pandas>=2.0
